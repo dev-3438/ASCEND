@@ -190,3 +190,4 @@ clean (40 tables), live uvicorn smoke (auth → player → hard solve = 145 XP,
 Doctor 20/20, Android/web exports OK, browser check of the Cloud Account
 screen with 0 console errors. Full details: `docs/PHASE5_REPORT.md`;
 backend runbook: `backend/README.md`.
+# ASCEND

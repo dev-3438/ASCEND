@@ -47,3 +47,13 @@ yarn-error.*
 backend/.env
 backend/.env.*
 !backend/.env.example
+
+# Python development files
+backend/.venv/
+backend/**/__pycache__/
+backend/**/.pytest_cache/
+
+# Local development databases
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
